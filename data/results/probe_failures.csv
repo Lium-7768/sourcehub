@@ -1,15 +1,15 @@
 ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
-129.146.121.203,8443,Oracle Corporation,Phoenix,US,true,37.694,0,all_tcp_ports_failed
-129.146.135.44,443,Oracle Corporation,Phoenix,US,true,40.05,0,all_tcp_ports_failed
+129.146.121.203,8443,Oracle Corporation,Phoenix,US,true,39.262,0,all_tcp_ports_failed
+129.146.135.44,443,Oracle Corporation,Phoenix,US,true,40.087,0,all_tcp_ports_failed
 129.146.104.110,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.120.12,8443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.125.108,8443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.127.77,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.137.214,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
+129.146.241.234,443,Oracle Corporation,Phoenix,US,true,38.72,0,all_tcp_ports_failed
 129.146.191.182,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.240.254,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
-129.146.241.234,443,Oracle Corporation,Phoenix,US,true,38.06,0,all_tcp_ports_failed
-129.146.241.23,443,Oracle Corporation,Phoenix,US,true,38.614,0,all_tcp_ports_failed
+129.146.241.23,443,Oracle Corporation,Phoenix,US,true,38.305,0,all_tcp_ports_failed
 129.146.174.117,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.188.78,444,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.196.8,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
@@ -17,22 +17,22 @@ ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
 129.146.228.56,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.24.105,5000,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.24.229,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
-129.146.246.3,80,Oracle Corporation,Phoenix,US,true,37.916,0,all_tcp_ports_failed
+129.146.246.3,80,Oracle Corporation,Phoenix,US,true,38.297,0,all_tcp_ports_failed
 129.146.248.65,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
-129.146.34.42,8443,Oracle Corporation,Phoenix,US,true,39.823,0,all_tcp_ports_failed
-129.146.254.25,443,Oracle Corporation,Phoenix,US,true,38.114,0,all_tcp_ports_failed
+129.146.254.25,443,Oracle Corporation,Phoenix,US,true,38.583,0,all_tcp_ports_failed
+129.146.34.42,8443,Oracle Corporation,Phoenix,US,true,39.097,0,all_tcp_ports_failed
 129.146.26.34,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.36.33,8443,ORACLE-BMC-31898,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.44.48,8443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
-129.146.47.160,8443,Oracle Corporation,Phoenix,US,true,37.227,0,all_tcp_ports_failed
+129.146.47.160,8443,Oracle Corporation,Phoenix,US,true,38.527,0,all_tcp_ports_failed
 129.146.49.224,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.51.158,8443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.55.116,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.56.190,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.59.19,8443,ORACLE-BMC-31898,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.64.119,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
-129.146.86.75,20000,Oracle Corporation,Phoenix,US,true,38.414,0,all_tcp_ports_failed
-129.146.91.19,8443,Oracle Corporation,Phoenix,US,true,37.86,0,all_tcp_ports_failed
+129.146.86.75,20000,Oracle Corporation,Phoenix,US,true,42.152,0,all_tcp_ports_failed
+129.146.91.19,8443,Oracle Corporation,Phoenix,US,true,39.332,0,all_tcp_ports_failed
 129.146.67.81,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.76.113,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.146.84.188,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
@@ -44,7 +44,7 @@ ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
 129.150.43.139,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
 129.150.46.113,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
 129.150.48.17,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
-129.153.208.95,443,Oracle Corporation,Phoenix,US,true,38.564,0,all_tcp_ports_failed
+129.153.208.95,443,Oracle Corporation,Phoenix,US,true,39.068,0,all_tcp_ports_failed
 129.150.61.161,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
 129.150.62.95,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
 129.151.21.236,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
@@ -55,40 +55,40 @@ ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
 129.153.42.27,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.153.70.168,4433,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.153.74.179,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
-129.153.77.133,443,Oracle Corporation,Phoenix,US,true,38.162,0,all_tcp_ports_failed
-129.153.96.228,443,Oracle Corporation,Phoenix,US,true,38.648,0,all_tcp_ports_failed
-129.158.54.181,443,Oracle Corporation,Ashburn,US,true,77.826,0,all_tcp_ports_failed
+129.153.96.228,443,Oracle Corporation,Phoenix,US,true,37.647,0,all_tcp_ports_failed
+129.153.77.133,443,Oracle Corporation,Phoenix,US,true,38.108,0,all_tcp_ports_failed
+129.158.54.181,443,Oracle Corporation,Ashburn,US,true,79.313,0,all_tcp_ports_failed
 129.153.97.149,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 129.158.198.180,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.158.205.155,444,ORACLE-BMC-31898,Ashburn,US,false,,100,all_tcp_ports_failed
 129.158.241.2,8443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.158.244.114,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
-129.159.34.196,443,Oracle Corporation,San Jose,US,true,20.438,0,all_tcp_ports_failed
+129.159.34.196,443,Oracle Corporation,San Jose,US,true,19.901,0,all_tcp_ports_failed
 129.159.47.168,2053,Oracle Corporation,San Jose,US,false,,100,all_tcp_ports_failed
 129.213.126.251,587,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.213.22.27,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.213.76.141,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.80.1.113,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
-129.80.151.218,443,Oracle Corporation,Ashburn,US,true,76.518,0,all_tcp_ports_failed
+129.80.151.218,443,Oracle Corporation,Ashburn,US,true,77.812,0,all_tcp_ports_failed
 129.80.180.249,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.80.224.246,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.80.224.7,8443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.80.228.226,443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 129.80.239.6,8443,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
-131.186.34.205,443,Oracle Corporation,Tokyo,JP,true,107.751,0,all_tcp_ports_failed
+131.186.34.205,443,Oracle Corporation,Tokyo,JP,true,108.375,0,all_tcp_ports_failed
 129.80.242.71,2083,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
-129.80.249.155,587,ORACLE-BMC-31898,Ashburn,US,true,78.478,0,all_tcp_ports_failed
+129.80.249.155,587,ORACLE-BMC-31898,Ashburn,US,true,82.051,0,all_tcp_ports_failed
 129.80.37.170,444,ORACLE-BMC-31898,Ashburn,US,false,,100,all_tcp_ports_failed
 130.110.12.69,443,Oracle Corporation,Windsor,US,false,,100,all_tcp_ports_failed
 130.110.250.30,2087,Oracle Corporation,Windsor,US,false,,100,all_tcp_ports_failed
 130.110.8.240,443,Oracle Corporation,Windsor,US,false,,100,all_tcp_ports_failed
 131.186.34.48,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 131.186.37.129,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
-13.230.34.30,,"AMAZON-02 - Amazon.com, Inc.",Tokyo,Japan,false,,100,all_tcp_ports_failed
 13.114.234.229,,"AMAZON-02 - Amazon.com, Inc.",Tokyo,Japan,false,,100,all_tcp_ports_failed
+13.230.34.30,,"AMAZON-02 - Amazon.com, Inc.",Tokyo,Japan,false,,100,all_tcp_ports_failed
 13.230.69.144,,"AMAZON-02 - Amazon.com, Inc.",Tokyo,Japan,false,,100,all_tcp_ports_failed
-132.145.127.203,2053,Oracle Corporation,Tokyo,JP,true,155.693,0,all_tcp_ports_failed
 131.186.45.179,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
+132.145.127.203,2053,Oracle Corporation,Tokyo,JP,true,141.895,0,all_tcp_ports_failed
 131.186.38.156,8443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 131.186.39.42,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 131.186.44.195,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
@@ -97,16 +97,16 @@ ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
 131.186.61.19,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 132.145.117.61,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 132.145.122.39,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
-132.226.158.192,443,ORACLE-BMC-31898,Phoenix,US,true,39.191,0,all_tcp_ports_failed
-132.226.48.243,443,Oracle Corporation,Ashburn,US,true,76.283,0,all_tcp_ports_failed
-132.145.208.240,443,Oracle Corporation,Ashburn,US,true,76.773,0,all_tcp_ports_failed
-132.226.12.74,443,Oracle Corporation,Tokyo,JP,true,121.11,0,all_tcp_ports_failed
-132.226.0.87,10443,Oracle Corporation,Tokyo,JP,true,113.311,0,all_tcp_ports_failed
+132.226.158.192,443,ORACLE-BMC-31898,Phoenix,US,true,38.309,0,all_tcp_ports_failed
+132.145.208.240,443,Oracle Corporation,Ashburn,US,true,77.289,0,all_tcp_ports_failed
+132.226.48.243,443,Oracle Corporation,Ashburn,US,true,77.663,0,all_tcp_ports_failed
+132.226.12.74,443,Oracle Corporation,Tokyo,JP,true,112.982,0,all_tcp_ports_failed
+132.226.0.87,10443,Oracle Corporation,Tokyo,JP,true,126.464,0,all_tcp_ports_failed
 132.226.110.19,443,ORACLE-BMC-31898,Phoenix,US,false,,100,all_tcp_ports_failed
 132.226.116.67,443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 132.226.124.16,8443,Oracle Corporation,Phoenix,US,false,,100,all_tcp_ports_failed
 132.226.5.22,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
-132.226.52.150,444,ORACLE-BMC-31898,Ashburn,US,true,76.133,0,all_tcp_ports_failed
+132.226.52.150,444,ORACLE-BMC-31898,Ashburn,US,true,77.386,0,all_tcp_ports_failed
 132.226.53.176,8880,Oracle Corporation,Ashburn,US,false,,100,all_tcp_ports_failed
 134.185.106.71,443,ORACLE-BMC-31898,Belmont,US,false,,100,all_tcp_ports_failed
 132.226.8.222,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
@@ -119,14 +119,13 @@ ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
 134.185.107.85,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 134.185.108.153,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 134.185.108.199,8443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
-134.185.110.100,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 134.185.110.149,443,ORACLE-BMC-31898,Belmont,US,false,,100,all_tcp_ports_failed
-134.185.110.208,443,ORACLE-BMC-31898,Belmont,US,true,142.738,0,all_tcp_ports_failed
+134.185.110.208,443,ORACLE-BMC-31898,Belmont,US,true,122.522,0,all_tcp_ports_failed
 134.185.110.40,8443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 134.122.194.186,,CTGSERVERLIMITED-AS-AP CTG Server Limited,Tokyo,Japan,false,,100,all_tcp_ports_failed
 134.185.114.211,443,ORACLE-BMC-31898,Belmont,US,false,,100,all_tcp_ports_failed
 134.185.85.76,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
-136.248.115.138,443,Oracle Corporation,Wayland,US,true,188.416,0,all_tcp_ports_failed
+136.248.115.138,443,Oracle Corporation,Wayland,US,true,188.443,0,all_tcp_ports_failed
 134.185.111.176,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 134.185.113.150,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 134.185.114.96,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
@@ -141,18 +140,18 @@ ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
 134.185.97.33,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 134.185.99.132,443,Oracle Corporation,Belmont,US,false,,100,all_tcp_ports_failed
 136.248.68.146,80,Oracle Corporation,Wayland,US,false,,100,all_tcp_ports_failed
-137.131.8.105,443,Oracle Corporation,La Jolla,US,true,42.532,0,all_tcp_ports_failed
-137.131.16.222,443,Oracle Corporation,La Jolla,US,true,41.053,0,all_tcp_ports_failed
-137.131.29.190,2443,Oracle Corporation,La Jolla,US,true,41.35,0,all_tcp_ports_failed
-137.131.19.74,2053,Oracle Corporation,La Jolla,US,true,41.238,0,all_tcp_ports_failed
+137.131.16.222,443,Oracle Corporation,La Jolla,US,true,41.168,0,all_tcp_ports_failed
+137.131.8.105,443,Oracle Corporation,La Jolla,US,true,41.035,0,all_tcp_ports_failed
+137.131.19.74,2053,Oracle Corporation,La Jolla,US,true,42.67,0,all_tcp_ports_failed
+137.131.29.190,2443,Oracle Corporation,La Jolla,US,false,,100,all_tcp_ports_failed
 137.131.5.203,443,Oracle Corporation,La Jolla,US,false,,100,all_tcp_ports_failed
 138.2.104.238,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
 138.2.106.64,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
 138.2.11.225,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 138.2.110.137,8443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
-138.2.16.61,8443,Oracle Corporation,Tokyo,JP,true,127.735,0,all_tcp_ports_failed
+138.2.16.61,8443,Oracle Corporation,Tokyo,JP,true,125.415,0,all_tcp_ports_failed
 138.2.111.233,443,Oracle Corporation,Singapore,SG,false,,100,all_tcp_ports_failed
-138.2.111.37,443,Oracle Corporation,Singapore,SG,true,188.488,0,all_tcp_ports_failed
+138.2.111.37,443,Oracle Corporation,Singapore,SG,true,190.549,0,all_tcp_ports_failed
 138.2.14.215,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 138.2.15.102,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 138.2.17.28,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
@@ -161,12 +160,12 @@ ip,port,org,city,country,ping_ok,ping_avg_ms,ping_loss_pct,tcp_error
 138.2.22.73,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 138.2.227.217,8880,Oracle Corporation,San Jose,US,false,,100,all_tcp_ports_failed
 138.2.228.82,1988,Oracle Corporation,San Jose,US,false,,100,all_tcp_ports_failed
-138.2.231.62,443,Oracle Corporation,San Jose,US,true,20.505,0,all_tcp_ports_failed
-138.2.238.240,443,Oracle Corporation,San Jose,US,true,19.355,0,all_tcp_ports_failed
-138.2.31.40,443,Oracle Corporation,Tokyo,JP,true,113.001,0,all_tcp_ports_failed
-138.2.3.84,4433,Oracle Corporation,Tokyo,JP,true,111.878,0,all_tcp_ports_failed
-138.2.36.109,443,Oracle Corporation,Osaka,JP,true,118.798,0,all_tcp_ports_failed
+138.2.238.240,443,Oracle Corporation,San Jose,US,true,20.507,0,all_tcp_ports_failed
+138.2.231.62,443,Oracle Corporation,San Jose,US,true,19.717,0,all_tcp_ports_failed
+138.2.36.109,443,Oracle Corporation,Osaka,JP,true,111.671,0,all_tcp_ports_failed
+138.2.3.84,4433,Oracle Corporation,Tokyo,JP,true,126.378,0,all_tcp_ports_failed
 138.2.3.89,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
+138.2.31.40,443,Oracle Corporation,Tokyo,JP,true,128.565,0,all_tcp_ports_failed
 138.2.26.66,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 138.2.29.16,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
 138.2.29.223,443,Oracle Corporation,Tokyo,JP,false,,100,all_tcp_ports_failed
