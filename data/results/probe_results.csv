@@ -1,133 +1,133 @@
 host,port,latency_ms,loss_pct,jitter_ms,ping_avg_ms,ping_min_ms,ping_max_ms,ping_loss_pct,ping_ok,tcp_avg_ms,tcp_min_ms,tcp_max_ms,tcp_jitter_ms,tcp_loss_pct,tcp_ok,score,org,city,country,checked_at
-129.146.173.121,8443,54,0,2,,,,100,false,54,53,55,2,0,true,89.2,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.811Z
-116.80.91.168,443,152,0,0,,,,100,false,152,152,152,0,0,true,69.6,"INFOSPHERE NTT PC Communications, Inc.",Tokyo,Japan,2027-01-01T23:03:36.161Z
-138.2.41.12,443,160,0,2,,,,100,false,160,159,161,2,0,true,68,Oracle Corporation,Osaka,JP,2027-01-01T23:13:47.224Z
-103.27.132.118,443,165.5,0,1,,,,100,false,165.5,165,166,1,0,true,66.9,SHOCK-1 - Shock Hosting LLC,Tokyo,Japan,2027-01-01T23:03:37.536Z
-134.122.194.186,443,167,0,8,,,,100,false,167,163,171,8,0,true,66.6,CTGSERVERLIMITED-AS-AP CTG Server Limited,Tokyo,Japan,2027-01-01T23:10:53.067Z
-132.145.127.93,443,169.5,0,35,,,,100,false,169.5,152,187,35,0,true,66.1,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.506Z
-134.185.111.151,3000,195,0,4,,,,100,false,195,193,197,4,0,true,61,Oracle Corporation,Belmont,US,2027-01-01T23:10:52.957Z
-129.153.172.64,443,5,50,0,,,,100,false,5,5,5,0,50,true,59,Oracle Corporation,Ashburn,US,2027-01-01T23:06:28.830Z
-129.158.203.186,443,5,50,0,,,,100,false,5,5,5,0,50,true,59,Oracle Corporation,Ashburn,US,2027-01-01T23:07:12.798Z
-129.158.50.59,8443,5,50,0,,,,100,false,5,5,5,0,50,true,59,Oracle Corporation,Ashburn,US,2027-01-01T23:07:12.799Z
-129.159.84.71,443,5,50,0,,,,100,false,5,5,5,0,50,true,59,Oracle Corporation,Ashburn,US,2027-01-01T23:07:12.800Z
-129.213.60.47,443,5,50,0,,,,100,false,5,5,5,0,50,true,59,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.766Z
-129.80.211.77,443,5,50,0,,,,100,false,5,5,5,0,50,true,59,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.767Z
-129.80.255.149,443,5,50,0,,,,100,false,5,5,5,0,50,true,59,Oracle Corporation,Ashburn,US,2027-01-01T23:08:40.734Z
-129.158.198.180,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:12.798Z
-129.158.198.241,8443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:12.798Z
-129.159.119.161,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:12.799Z
-129.213.120.186,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:12.800Z
-129.213.126.80,4443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.766Z
-129.213.36.42,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.766Z
-129.213.49.244,8080,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.766Z
-129.213.54.81,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.766Z
-129.213.55.160,80,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.766Z
-129.80.113.95,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.767Z
-129.80.132.4,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.767Z
-129.80.135.219,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,ORACLE-BMC-31898,Ashburn,US,2027-01-01T23:07:56.767Z
-129.80.146.124,8443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:07:56.767Z
-129.80.47.196,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:08:40.735Z
-129.80.68.208,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:08:40.735Z
-132.145.165.127,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:10:08.606Z
-132.145.166.33,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:10:08.606Z
-132.145.209.143,8443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:10:08.606Z
-132.145.217.215,443,6,50,0,,,,100,false,6,6,6,0,50,true,58.8,Oracle Corporation,Ashburn,US,2027-01-01T23:10:08.606Z
-129.121.73.82,80,8,50,0,,,,100,false,8,8,8,0,50,true,58.4,Oracle Corporation,Burlington,US,2027-01-01T23:03:35.714Z
-129.80.245.249,443,12,50,0,,,,100,false,12,12,12,0,50,true,57.6,Oracle Corporation,Ashburn,US,2027-01-01T23:08:40.740Z
-129.150.52.71,443,233.5,0,7,,,,100,false,233.5,230,237,7,0,true,53.3,Oracle Corporation,Singapore,SG,2027-01-01T23:05:46.858Z
-137.131.58.128,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,La Jolla,US,2027-01-01T23:12:19.022Z
-129.146.132.240,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.761Z
-129.146.137.136,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.760Z
-129.146.138.164,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.760Z
-129.146.143.204,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.760Z
-129.146.165.161,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.761Z
-129.146.2.46,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:04:18.510Z
-129.146.213.162,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:04:18.510Z
-129.146.24.202,8443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:04:18.510Z
-129.146.246.118,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:04:18.511Z
-129.146.252.95,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.477Z
-129.146.3.163,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.477Z
-129.146.47.193,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.478Z
-129.146.49.224,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.479Z
-129.146.9.224,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:05:46.446Z
-129.153.124.177,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:06:28.878Z
-129.153.126.127,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:06:28.878Z
-129.153.221.229,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:06:28.879Z
-129.153.77.227,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:07:12.845Z
-132.226.110.161,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:10:08.654Z
-132.226.26.196,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-01T23:10:08.656Z
-137.131.20.151,8443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,La Jolla,US,2027-01-01T23:12:19.021Z
-137.131.55.145,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,La Jolla,US,2027-01-01T23:12:19.022Z
-137.131.59.0,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,La Jolla,US,2027-01-01T23:12:19.023Z
-137.131.8.2,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,La Jolla,US,2027-01-01T23:12:19.022Z
-129.146.129.30,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.761Z
-129.146.136.106,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.761Z
-129.146.143.39,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:03:35.761Z
-129.146.185.214,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:04:18.510Z
-129.146.188.242,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:04:18.510Z
-129.146.20.44,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:04:18.511Z
-129.146.252.85,8443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.478Z
-129.146.36.178,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.479Z
-129.146.47.116,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.479Z
-129.146.48.121,2052,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.479Z
-129.153.115.165,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:06:28.878Z
-129.153.200.99,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:06:28.879Z
-132.226.112.137,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:10:08.655Z
-132.226.125.73,8443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-01T23:10:08.655Z
-137.131.19.31,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,La Jolla,US,2027-01-01T23:12:19.022Z
-129.146.84.32,443,55,50,0,,,,100,false,55,55,55,0,50,true,49,Oracle Corporation,Phoenix,US,2027-01-01T23:05:46.447Z
-129.159.37.136,443,59,50,0,,,,100,false,59,59,59,0,50,true,48.2,Oracle Corporation,San Jose,US,2027-01-01T23:07:12.853Z
-129.159.42.237,8443,59,50,0,,,,100,false,59,59,59,0,50,true,48.2,Oracle Corporation,San Jose,US,2027-01-01T23:07:12.853Z
-138.2.232.216,8443,59,50,0,,,,100,false,59,59,59,0,50,true,48.2,Oracle Corporation,San Jose,US,2027-01-01T23:13:46.963Z
-129.153.122.95,443,60,50,0,,,,100,false,60,60,60,0,50,true,48,Oracle Corporation,Phoenix,US,2027-01-01T23:06:28.885Z
-138.2.224.183,443,60,50,0,,,,100,false,60,60,60,0,50,true,48,Oracle Corporation,San Jose,US,2027-01-01T23:13:02.997Z
-138.2.226.178,443,60,50,0,,,,100,false,60,60,60,0,50,true,48,Oracle Corporation,San Jose,US,2027-01-01T23:13:02.997Z
-138.2.226.71,443,60,50,0,,,,100,false,60,60,60,0,50,true,48,Oracle Corporation,San Jose,US,2027-01-01T23:13:02.997Z
-138.2.236.155,9999,60,50,0,,,,100,false,60,60,60,0,50,true,48,Oracle Corporation,San Jose,US,2027-01-01T23:13:46.964Z
-129.146.46.164,443,66,50,0,,,,100,false,66,66,66,0,50,true,46.8,Oracle Corporation,Phoenix,US,2027-01-01T23:05:02.491Z
-130.110.249.47,443,93,50,0,,,,100,false,93,93,93,0,50,true,41.4,Oracle Corporation,Windsor,US,2027-01-01T23:08:40.823Z
-130.110.0.203,443,99,50,0,,,,100,false,99,99,99,0,50,true,40.2,Oracle Corporation,Windsor,US,2027-01-01T23:08:40.828Z
-129.121.34.61,443,118,50,0,,,,100,false,118,118,118,0,50,true,36.4,Oracle Corporation,Burlington,US,2027-01-01T23:03:35.823Z
-132.145.125.101,443,151,50,0,,,,100,false,151,151,151,0,50,true,29.8,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.322Z
-132.145.126.33,443,151,50,0,,,,100,false,151,151,151,0,50,true,29.8,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.321Z
-131.186.33.68,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:08:40.882Z
-131.186.35.251,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:08:40.882Z
-131.186.39.8,4444,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.320Z
-131.186.44.45,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.321Z
-131.186.45.156,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.321Z
-132.145.127.84,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.322Z
-132.226.11.209,9443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:10:08.753Z
-132.226.7.85,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:10:52.720Z
-138.2.10.226,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:12:19.121Z
-138.2.14.49,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:13:03.088Z
-138.2.18.82,8880,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:13:03.089Z
-138.2.19.153,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:13:03.089Z
-138.2.21.81,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:13:03.089Z
-138.2.22.128,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:13:03.089Z
-138.2.31.37,443,152,50,0,,,,100,false,152,152,152,0,50,true,29.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:13:47.057Z
-131.186.41.101,443,154,50,0,,,,100,false,154,154,154,0,50,true,29.2,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.322Z
-131.186.42.81,443,155,50,0,,,,100,false,155,155,155,0,50,true,29,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.324Z
-131.186.39.88,443,156,50,0,,,,100,false,156,156,156,0,50,true,28.8,Oracle Corporation,Tokyo,JP,2027-01-01T23:09:26.324Z
-133.167.66.12,80,157,50,0,,,,100,false,157,157,157,0,50,true,28.6,SAKURA-C SAKURA Internet Inc.,Osaka,Japan,2027-01-01T23:10:52.726Z
-138.2.2.28,443,157,50,0,,,,100,false,157,157,157,0,50,true,28.6,Oracle Corporation,Tokyo,JP,2027-01-01T23:13:03.094Z
-138.2.32.6,443,157,50,0,,,,100,false,157,157,157,0,50,true,28.6,Oracle Corporation,Osaka,JP,2027-01-01T23:13:47.062Z
-138.2.36.3,443,157,50,0,,,,100,false,157,157,157,0,50,true,28.6,Oracle Corporation,Osaka,JP,2027-01-01T23:13:47.063Z
-138.2.39.24,443,157,50,0,,,,100,false,157,157,157,0,50,true,28.6,Oracle Corporation,Osaka,JP,2027-01-01T23:13:47.063Z
-138.2.36.167,443,158,50,0,,,,100,false,158,158,158,0,50,true,28.4,Oracle Corporation,Osaka,JP,2027-01-01T23:13:47.063Z
-134.185.104.199,443,189,50,0,,,,100,false,189,189,189,0,50,true,22.2,Oracle Corporation,Belmont,US,2027-01-01T23:10:52.758Z
-134.185.110.100,443,189,50,0,,,,100,false,189,189,189,0,50,true,22.2,Oracle Corporation,Belmont,US,2027-01-01T23:10:52.759Z
-134.185.116.212,443,222,50,0,,,,100,false,222,222,222,0,50,true,15.6,Oracle Corporation,Belmont,US,2027-01-01T23:11:35.222Z
-129.150.36.185,65,229,50,0,,,,100,false,229,229,229,0,50,true,14.2,Oracle Corporation,Singapore,SG,2027-01-01T23:05:46.622Z
-129.150.41.94,443,229,50,0,,,,100,false,229,229,229,0,50,true,14.2,Oracle Corporation,Singapore,SG,2027-01-01T23:05:46.623Z
-134.185.82.94,443,229,50,0,,,,100,false,229,229,229,0,50,true,14.2,ORACLE-BMC-31898,Belmont,US,2027-01-01T23:11:35.230Z
-134.185.84.145,443,229,50,0,,,,100,false,229,229,229,0,50,true,14.2,ORACLE-BMC-31898,Belmont,US,2027-01-01T23:11:35.230Z
-134.185.88.229,443,229,50,0,,,,100,false,229,229,229,0,50,true,14.2,Oracle Corporation,Belmont,US,2027-01-01T23:11:35.231Z
-134.185.88.235,2096,229,50,0,,,,100,false,229,229,229,0,50,true,14.2,Oracle Corporation,Belmont,US,2027-01-01T23:11:35.230Z
-138.2.101.183,443,229,50,0,,,,100,false,229,229,229,0,50,true,14.2,Oracle Corporation,Singapore,SG,2027-01-01T23:12:19.198Z
-129.150.46.130,9527,230,50,0,,,,100,false,230,230,230,0,50,true,14,Oracle Corporation,Singapore,SG,2027-01-01T23:05:46.624Z
-129.150.63.187,8443,230,50,0,,,,100,false,230,230,230,0,50,true,14,Oracle Corporation,Singapore,SG,2027-01-01T23:06:29.054Z
-138.2.102.105,443,230,50,0,,,,100,false,230,230,230,0,50,true,14,Oracle Corporation,Singapore,SG,2027-01-01T23:12:19.199Z
-138.2.107.0,443,231,50,0,,,,100,false,231,231,231,0,50,true,13.8,Oracle Corporation,Singapore,SG,2027-01-01T23:12:19.201Z
-129.150.50.84,443,235,50,0,,,,100,false,235,235,235,0,50,true,13,Oracle Corporation,Singapore,SG,2027-01-01T23:05:46.629Z
-129.150.55.155,443,238,50,0,,,,100,false,238,238,238,0,50,true,12.4,Oracle Corporation,Singapore,SG,2027-01-01T23:06:29.062Z
-129.150.41.236,443,240,50,0,,,,100,false,240,240,240,0,50,true,12,Oracle Corporation,Singapore,SG,2027-01-01T23:05:46.633Z
+129.146.173.121,8443,54,0,2,,,,100,false,54,53,55,2,0,true,89.2,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.258Z
+132.145.127.93,443,135,0,2,,,,100,false,135,134,136,2,0,true,73,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.884Z
+116.80.91.168,443,137.5,0,7,,,,100,false,137.5,134,141,7,0,true,72.5,"INFOSPHERE NTT PC Communications, Inc.",Tokyo,Japan,2027-01-02T04:17:27.560Z
+138.2.41.12,443,141,0,2,,,,100,false,141,140,142,2,0,true,71.8,Oracle Corporation,Osaka,JP,2027-01-02T04:27:38.632Z
+103.27.132.118,443,146,0,0,,,,100,false,146,146,146,0,0,true,70.8,SHOCK-1 - Shock Hosting LLC,Tokyo,Japan,2027-01-02T04:17:28.944Z
+134.122.194.186,443,162,0,22,,,,100,false,162,151,173,22,0,true,67.6,CTGSERVERLIMITED-AS-AP CTG Server Limited,Tokyo,Japan,2027-01-02T04:24:44.515Z
+134.185.111.151,3000,183,0,34,,,,100,false,183,166,200,34,0,true,63.4,Oracle Corporation,Belmont,US,2027-01-02T04:24:44.381Z
+129.150.52.71,443,203.5,0,1,,,,100,false,203.5,203,204,1,0,true,59.3,Oracle Corporation,Singapore,SG,2027-01-02T04:19:38.245Z
+129.158.50.59,8443,23,50,0,,,,100,false,23,23,23,0,50,true,55.4,Oracle Corporation,Ashburn,US,2027-01-02T04:21:04.264Z
+129.80.135.219,443,23,50,0,,,,100,false,23,23,23,0,50,true,55.4,ORACLE-BMC-31898,Ashburn,US,2027-01-02T04:21:48.231Z
+129.80.146.124,8443,23,50,0,,,,100,false,23,23,23,0,50,true,55.4,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.231Z
+129.80.211.77,443,23,50,0,,,,100,false,23,23,23,0,50,true,55.4,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.231Z
+129.213.49.244,8080,24,50,0,,,,100,false,24,24,24,0,50,true,55.2,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.231Z
+129.213.54.81,443,24,50,0,,,,100,false,24,24,24,0,50,true,55.2,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.231Z
+129.213.55.160,80,24,50,0,,,,100,false,24,24,24,0,50,true,55.2,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.231Z
+129.213.60.47,443,24,50,0,,,,100,false,24,24,24,0,50,true,55.2,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.231Z
+129.80.47.196,443,24,50,0,,,,100,false,24,24,24,0,50,true,55.2,Oracle Corporation,Ashburn,US,2027-01-02T04:22:32.200Z
+132.145.209.143,8443,24,50,0,,,,100,false,24,24,24,0,50,true,55.2,Oracle Corporation,Ashburn,US,2027-01-02T04:24:00.071Z
+129.158.203.186,443,26,50,0,,,,100,false,26,26,26,0,50,true,54.8,Oracle Corporation,Ashburn,US,2027-01-02T04:21:04.266Z
+129.80.113.95,443,26,50,0,,,,100,false,26,26,26,0,50,true,54.8,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.234Z
+129.158.198.180,443,27,50,0,,,,100,false,27,27,27,0,50,true,54.6,Oracle Corporation,Ashburn,US,2027-01-02T04:21:04.266Z
+129.158.198.241,8443,27,50,0,,,,100,false,27,27,27,0,50,true,54.6,Oracle Corporation,Ashburn,US,2027-01-02T04:21:04.266Z
+129.213.126.80,4443,27,50,0,,,,100,false,27,27,27,0,50,true,54.6,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.234Z
+129.80.132.4,443,27,50,0,,,,100,false,27,27,27,0,50,true,54.6,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.235Z
+129.80.255.149,443,27,50,0,,,,100,false,27,27,27,0,50,true,54.6,Oracle Corporation,Ashburn,US,2027-01-02T04:22:32.202Z
+129.121.73.82,80,28,50,0,,,,100,false,28,28,28,0,50,true,54.4,Oracle Corporation,Burlington,US,2027-01-02T04:17:27.181Z
+129.213.36.42,443,28,50,0,,,,100,false,28,28,28,0,50,true,54.4,Oracle Corporation,Ashburn,US,2027-01-02T04:21:48.235Z
+129.153.172.64,443,29,50,0,,,,100,false,29,29,29,0,50,true,54.2,Oracle Corporation,Ashburn,US,2027-01-02T04:20:20.301Z
+132.145.165.127,443,29,50,0,,,,100,false,29,29,29,0,50,true,54.2,Oracle Corporation,Ashburn,US,2027-01-02T04:24:00.076Z
+129.80.68.208,443,30,50,0,,,,100,false,30,30,30,0,50,true,54,Oracle Corporation,Ashburn,US,2027-01-02T04:22:32.206Z
+129.213.120.186,443,31,50,0,,,,100,false,31,31,31,0,50,true,53.8,Oracle Corporation,Ashburn,US,2027-01-02T04:21:04.271Z
+132.145.166.33,443,31,50,0,,,,100,false,31,31,31,0,50,true,53.8,Oracle Corporation,Ashburn,US,2027-01-02T04:24:00.078Z
+132.145.217.215,443,31,50,0,,,,100,false,31,31,31,0,50,true,53.8,Oracle Corporation,Ashburn,US,2027-01-02T04:24:00.078Z
+129.159.119.161,443,36,50,0,,,,100,false,36,36,36,0,50,true,52.8,Oracle Corporation,Ashburn,US,2027-01-02T04:21:04.276Z
+129.159.37.136,443,38,50,0,,,,100,false,38,38,38,0,50,true,52.4,Oracle Corporation,San Jose,US,2027-01-02T04:21:04.278Z
+129.159.42.237,8443,38,50,0,,,,100,false,38,38,38,0,50,true,52.4,Oracle Corporation,San Jose,US,2027-01-02T04:21:04.278Z
+138.2.224.183,443,38,50,0,,,,100,false,38,38,38,0,50,true,52.4,Oracle Corporation,San Jose,US,2027-01-02T04:26:54.422Z
+138.2.226.178,443,38,50,0,,,,100,false,38,38,38,0,50,true,52.4,Oracle Corporation,San Jose,US,2027-01-02T04:26:54.422Z
+138.2.226.71,443,38,50,0,,,,100,false,38,38,38,0,50,true,52.4,Oracle Corporation,San Jose,US,2027-01-02T04:26:54.422Z
+138.2.236.155,9999,38,50,0,,,,100,false,38,38,38,0,50,true,52.4,Oracle Corporation,San Jose,US,2027-01-02T04:27:38.389Z
+138.2.232.216,8443,39,50,0,,,,100,false,39,39,39,0,50,true,52.2,Oracle Corporation,San Jose,US,2027-01-02T04:27:38.390Z
+129.146.138.164,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.206Z
+129.146.143.204,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.206Z
+129.146.143.39,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.206Z
+129.146.36.178,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.924Z
+129.153.221.229,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,Phoenix,US,2027-01-02T04:20:20.325Z
+132.226.26.196,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,Phoenix,US,2027-01-02T04:24:00.100Z
+137.131.8.2,443,52,50,0,,,,100,false,52,52,52,0,50,true,49.6,Oracle Corporation,La Jolla,US,2027-01-02T04:26:10.469Z
+129.146.136.106,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.206Z
+129.146.185.214,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:09.956Z
+129.146.188.242,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:09.956Z
+129.146.20.44,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:09.957Z
+129.146.24.202,8443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:09.957Z
+129.146.246.118,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:09.958Z
+129.146.252.85,8443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.924Z
+129.146.9.224,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:19:37.893Z
+129.153.115.165,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:20:20.325Z
+129.153.122.95,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:20:20.325Z
+129.153.124.177,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:20:20.325Z
+129.153.126.127,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:20:20.325Z
+129.153.200.99,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:20:20.325Z
+129.153.77.227,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:21:04.292Z
+132.226.110.161,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:24:00.101Z
+132.226.112.137,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:24:00.101Z
+132.226.125.73,8443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,Phoenix,US,2027-01-02T04:24:00.101Z
+137.131.58.128,443,53,50,0,,,,100,false,53,53,53,0,50,true,49.4,Oracle Corporation,La Jolla,US,2027-01-02T04:26:10.469Z
+129.146.132.240,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.207Z
+129.146.165.161,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.208Z
+129.146.2.46,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-02T04:18:09.958Z
+129.146.3.163,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.925Z
+137.131.19.31,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,La Jolla,US,2027-01-02T04:26:10.469Z
+137.131.20.151,8443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,La Jolla,US,2027-01-02T04:26:10.470Z
+137.131.55.145,443,54,50,0,,,,100,false,54,54,54,0,50,true,49.2,Oracle Corporation,La Jolla,US,2027-01-02T04:26:10.470Z
+129.146.48.121,2052,55,50,0,,,,100,false,55,55,55,0,50,true,49,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.927Z
+129.146.49.224,443,55,50,0,,,,100,false,55,55,55,0,50,true,49,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.927Z
+129.146.47.116,443,56,50,0,,,,100,false,56,56,56,0,50,true,48.8,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.929Z
+129.146.47.193,443,56,50,0,,,,100,false,56,56,56,0,50,true,48.8,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.928Z
+129.146.84.32,443,56,50,0,,,,100,false,56,56,56,0,50,true,48.8,Oracle Corporation,Phoenix,US,2027-01-02T04:19:37.896Z
+129.146.129.30,443,58,50,0,,,,100,false,58,58,58,0,50,true,48.4,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.211Z
+129.146.213.162,443,58,50,0,,,,100,false,58,58,58,0,50,true,48.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:09.962Z
+129.146.137.136,443,59,50,0,,,,100,false,59,59,59,0,50,true,48.2,Oracle Corporation,Phoenix,US,2027-01-02T04:17:27.212Z
+129.146.252.95,443,59,50,0,,,,100,false,59,59,59,0,50,true,48.2,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.930Z
+137.131.59.0,443,60,50,0,,,,100,false,60,60,60,0,50,true,48,Oracle Corporation,La Jolla,US,2027-01-02T04:26:10.476Z
+129.146.46.164,443,68,50,0,,,,100,false,68,68,68,0,50,true,46.4,Oracle Corporation,Phoenix,US,2027-01-02T04:18:53.940Z
+129.80.245.249,443,86,50,0,,,,100,false,86,86,86,0,50,true,42.8,Oracle Corporation,Ashburn,US,2027-01-02T04:22:32.261Z
+130.110.249.47,443,111,50,0,,,,100,false,111,111,111,0,50,true,37.8,Oracle Corporation,Windsor,US,2027-01-02T04:22:32.287Z
+129.159.84.71,443,118,50,0,,,,100,false,118,118,118,0,50,true,36.4,Oracle Corporation,Ashburn,US,2027-01-02T04:21:04.358Z
+130.110.0.203,443,118,50,0,,,,100,false,118,118,118,0,50,true,36.4,Oracle Corporation,Windsor,US,2027-01-02T04:22:32.294Z
+132.226.11.209,9443,133,50,0,,,,100,false,133,133,133,0,50,true,33.4,Oracle Corporation,Tokyo,JP,2027-01-02T04:24:00.181Z
+138.2.19.153,443,133,50,0,,,,100,false,133,133,133,0,50,true,33.4,Oracle Corporation,Tokyo,JP,2027-01-02T04:26:54.517Z
+138.2.21.81,443,133,50,0,,,,100,false,133,133,133,0,50,true,33.4,Oracle Corporation,Tokyo,JP,2027-01-02T04:26:54.517Z
+138.2.22.128,443,133,50,0,,,,100,false,133,133,133,0,50,true,33.4,Oracle Corporation,Tokyo,JP,2027-01-02T04:26:54.517Z
+131.186.44.45,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.750Z
+132.145.125.101,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.751Z
+132.145.126.33,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.751Z
+132.145.127.84,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.751Z
+132.226.7.85,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:24:44.151Z
+138.2.10.226,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:26:10.550Z
+138.2.18.82,8880,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:26:54.518Z
+138.2.2.28,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:26:54.518Z
+138.2.31.37,443,134,50,0,,,,100,false,134,134,134,0,50,true,33.2,Oracle Corporation,Tokyo,JP,2027-01-02T04:27:38.486Z
+131.186.39.88,443,136,50,0,,,,100,false,136,136,136,0,50,true,32.8,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.752Z
+131.186.42.81,443,136,50,0,,,,100,false,136,136,136,0,50,true,32.8,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.752Z
+131.186.45.156,443,136,50,0,,,,100,false,136,136,136,0,50,true,32.8,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.752Z
+133.167.66.12,80,139,50,0,,,,100,false,139,139,139,0,50,true,32.2,SAKURA-C SAKURA Internet Inc.,Osaka,Japan,2027-01-02T04:24:44.155Z
+138.2.32.6,443,139,50,0,,,,100,false,139,139,139,0,50,true,32.2,Oracle Corporation,Osaka,JP,2027-01-02T04:27:38.491Z
+138.2.36.167,443,139,50,0,,,,100,false,139,139,139,0,50,true,32.2,Oracle Corporation,Osaka,JP,2027-01-02T04:27:38.491Z
+131.186.35.251,443,140,50,0,,,,100,false,140,140,140,0,50,true,32,Oracle Corporation,Tokyo,JP,2027-01-02T04:22:32.317Z
+131.186.39.8,4444,140,50,0,,,,100,false,140,140,140,0,50,true,32,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.756Z
+138.2.14.49,443,140,50,0,,,,100,false,140,140,140,0,50,true,32,Oracle Corporation,Tokyo,JP,2027-01-02T04:26:54.523Z
+138.2.36.3,443,140,50,0,,,,100,false,140,140,140,0,50,true,32,Oracle Corporation,Osaka,JP,2027-01-02T04:27:38.492Z
+138.2.39.24,443,140,50,0,,,,100,false,140,140,140,0,50,true,32,Oracle Corporation,Osaka,JP,2027-01-02T04:27:38.492Z
+131.186.33.68,443,142,50,0,,,,100,false,142,142,142,0,50,true,31.6,Oracle Corporation,Tokyo,JP,2027-01-02T04:22:32.318Z
+131.186.41.101,443,146,50,0,,,,100,false,146,146,146,0,50,true,30.8,Oracle Corporation,Tokyo,JP,2027-01-02T04:23:17.762Z
+129.121.34.61,443,150,50,0,,,,100,false,150,150,150,0,50,true,30,Oracle Corporation,Burlington,US,2027-01-02T04:17:27.302Z
+134.185.104.199,443,193,50,0,,,,100,false,193,193,193,0,50,true,21.4,Oracle Corporation,Belmont,US,2027-01-02T04:24:44.209Z
+134.185.116.212,443,193,50,0,,,,100,false,193,193,193,0,50,true,21.4,Oracle Corporation,Belmont,US,2027-01-02T04:25:26.641Z
+134.185.110.100,443,200,50,0,,,,100,false,200,200,200,0,50,true,20,Oracle Corporation,Belmont,US,2027-01-02T04:24:44.217Z
+129.150.63.187,8443,202,50,0,,,,100,false,202,202,202,0,50,true,19.6,Oracle Corporation,Singapore,SG,2027-01-02T04:20:20.474Z
+138.2.102.105,443,202,50,0,,,,100,false,202,202,202,0,50,true,19.6,Oracle Corporation,Singapore,SG,2027-01-02T04:26:10.618Z
+129.150.36.185,65,203,50,0,,,,100,false,203,203,203,0,50,true,19.4,Oracle Corporation,Singapore,SG,2027-01-02T04:19:38.043Z
+129.150.50.84,443,203,50,0,,,,100,false,203,203,203,0,50,true,19.4,Oracle Corporation,Singapore,SG,2027-01-02T04:19:38.043Z
+134.185.82.94,443,203,50,0,,,,100,false,203,203,203,0,50,true,19.4,ORACLE-BMC-31898,Belmont,US,2027-01-02T04:25:26.651Z
+134.185.88.235,2096,203,50,0,,,,100,false,203,203,203,0,50,true,19.4,Oracle Corporation,Belmont,US,2027-01-02T04:25:26.651Z
+134.185.88.229,443,204,50,0,,,,100,false,204,204,204,0,50,true,19.2,Oracle Corporation,Belmont,US,2027-01-02T04:25:26.652Z
+138.2.107.0,443,205,50,0,,,,100,false,205,205,205,0,50,true,19,Oracle Corporation,Singapore,SG,2027-01-02T04:26:10.621Z
+129.150.41.236,443,207,50,0,,,,100,false,207,207,207,0,50,true,18.6,Oracle Corporation,Singapore,SG,2027-01-02T04:19:38.047Z
+129.150.41.94,443,207,50,0,,,,100,false,207,207,207,0,50,true,18.6,Oracle Corporation,Singapore,SG,2027-01-02T04:19:38.047Z
+129.150.55.155,443,207,50,0,,,,100,false,207,207,207,0,50,true,18.6,Oracle Corporation,Singapore,SG,2027-01-02T04:20:20.478Z
+129.150.46.130,9527,210,50,0,,,,100,false,210,210,210,0,50,true,18,Oracle Corporation,Singapore,SG,2027-01-02T04:19:38.050Z
+134.185.84.145,443,210,50,0,,,,100,false,210,210,210,0,50,true,18,ORACLE-BMC-31898,Belmont,US,2027-01-02T04:25:26.658Z
+138.2.101.183,443,210,50,0,,,,100,false,210,210,210,0,50,true,18,Oracle Corporation,Singapore,SG,2027-01-02T04:26:10.626Z
